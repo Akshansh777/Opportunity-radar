@@ -1,3 +1,3 @@
-### 📅 Daily Opportunity Digest: December 08, 2026
+### 📅 Daily Opportunity Digest: December 09, 2026
 
 No opportunities or courses found in the last 48 hours. Check back tomorrow.
